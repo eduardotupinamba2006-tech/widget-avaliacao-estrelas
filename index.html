@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Widget de Avaliação</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Avalie sua experiência</h1>
+    <p class="hint">Como você avalia nosso atendimento?</p>
+
+    <div class="stars" id="stars">
+      <span class="star" data-value="1">★</span>
+      <span class="star" data-value="2">★</span>
+      <span class="star" data-value="3">★</span>
+      <span class="star" data-value="4">★</span>
+      <span class="star" data-value="5">★</span>
+    </div>
+    <p id="rating-label" class="rating-label">Toque em uma estrela</p>
+
+    <textarea id="comment" rows="3" placeholder="Deixe um comentário (opcional)"></textarea>
+    <button id="submit-btn">Enviar avaliação</button>
+    <p id="feedback" class="feedback"></p>
+
+    <div class="stats">
+      <h3>Avaliações da comunidade</h3>
+      <div class="stat-row"><span>5 ★</span><div class="bar"><div style="width:70%"></div></div><span>70%</span></div>
+      <div class="stat-row"><span>4 ★</span><div class="bar"><div style="width:18%"></div></div><span>18%</span></div>
+      <div class="stat-row"><span>3 ★</span><div class="bar"><div style="width:7%"></div></div><span>7%</span></div>
+      <div class="stat-row"><span>2 ★</span><div class="bar"><div style="width:3%"></div></div><span>3%</span></div>
+      <div class="stat-row"><span>1 ★</span><div class="bar"><div style="width:2%"></div></div><span>2%</span></div>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

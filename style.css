@@ -1,0 +1,24 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Arial, sans-serif; }
+body { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #f4f5f7; padding: 20px; }
+.card { background: #fff; width: 100%; max-width: 400px; border-radius: 16px; padding: 30px; text-align: center; box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+h1 { color: #222; font-size: 20px; margin-bottom: 6px; }
+.hint { color: #888; font-size: 13px; margin-bottom: 16px; }
+
+.stars { font-size: 40px; margin-bottom: 8px; }
+.star { color: #ddd; cursor: pointer; transition: color 0.15s, transform 0.1s; }
+.star.hovered, .star.selected { color: #f1c40f; }
+.star:hover { transform: scale(1.15); }
+.rating-label { color: #666; font-size: 13px; margin-bottom: 16px; min-height: 18px; }
+
+textarea { width: 100%; padding: 12px; border: 2px solid #eee; border-radius: 8px; font-size: 13px; resize: vertical; margin-bottom: 12px; }
+#submit-btn { width: 100%; padding: 12px; border: none; border-radius: 8px; background: #4a5cff; color: #fff; font-weight: bold; cursor: pointer; }
+#submit-btn:hover { filter: brightness(1.15); }
+.feedback { color: #27ae60; font-weight: bold; margin-top: 12px; min-height: 18px; }
+
+.stats { border-top: 1px solid #eee; margin-top: 24px; padding-top: 20px; text-align: left; }
+.stats h3 { font-size: 13px; color: #666; margin-bottom: 12px; text-align: center; }
+.stat-row { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; font-size: 12px; color: #666; }
+.stat-row span:first-child { width: 30px; }
+.stat-row span:last-child { width: 34px; text-align: right; }
+.bar { flex: 1; height: 8px; background: #eee; border-radius: 4px; overflow: hidden; }
+.bar div { height: 100%; background: #f1c40f; }
